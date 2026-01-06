@@ -3,7 +3,7 @@
     "version": "1.0",
     "name": "Leads tracker",
     "action": {
-        "default_popup": "C-index.html",
+        "default_popup": "index.html",
         "default_icon": "icon.png"
     },
     "permissions": [
